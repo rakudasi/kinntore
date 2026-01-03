@@ -1,0 +1,13 @@
+# 仮想環境は上げない
+venv/
+env/
+
+# コンパイルされたファイルは上げない
+__pycache__/
+*.pyc
+
+# データベースは上げない
+db.sqlite3
+
+# Windowsの不要ファイル
+.DS_Store
